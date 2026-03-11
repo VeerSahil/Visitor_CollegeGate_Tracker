@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Dashboard | Smart Campus</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <header class="dash-header">
+            <div class="header-left">
+                <div class="dash-logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div>
+                    <h1>Security Dashboard</h1>
+                    <p>Real-time visitor monitoring system</p>
+                </div>
+            </div>
+            <a href="../index.html" class="back-home-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Back to Home
+            </a>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card blue-glass">
+                <div class="stat-info">
+                    <label>Total Visitors Today</label>
+                    <span class="stat-number" id="total-count">10</span>
+                </div>
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </div>
+            </div>
+            <div class="stat-card green-glass">
+                <div class="stat-info">
+                    <label>Visitors Inside</label>
+                    <span class="stat-number" id="inside-count">8</span>
+                </div>
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="stat-card red-glass">
+                <div class="stat-info">
+                    <label>Time Exceeded</label>
+                    <span class="stat-number" id="exceeded-count">0</span>
+                </div>
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                </div>
+            </div>
+            <div class="stat-card purple-glass">
+                <div class="stat-info">
+                    <label>Frequent Visitors</label>
+                    <span class="stat-number" id="frequent-count">0</span>
+                </div>
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><circle cx="19" cy="11" r="2"></circle><path d="M17 9l.35-1"></path><path d="M20 12l1 .35"></path></svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="log-container">
+            <div class="log-header">
+                <div>
+                    <h2>Active Visitor Log</h2>
+                    <p>Showing all visitor entries for <span id="current-date">--/--/----</span></p>
+                </div>
+            </div>
+            
+            <div class="table-scroll">
+                <table id="visitorLog">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Purpose</th>
+                            <th>Entry Time</th>
+                            <th>Expected Exit</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="log-body">
+                        </tbody>
+                </table>
+            </div>
+            
+            <footer class="log-footer">
+                <p>Last updated: <span id="last-updated">Just now</span></p>
+                <p>Total entries: <span id="footer-count">0</span></p>
+            </footer>
+        </section>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

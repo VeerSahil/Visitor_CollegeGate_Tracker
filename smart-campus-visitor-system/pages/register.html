@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Registration | Smart Campus</title>
+    <link rel="stylesheet" href="../css/main.css"> <link rel="stylesheet" href="../css/forms.css">
+</head>
+<body>
+    <div class="registration-container">
+        <nav class="top-nav">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Back to Home
+            </a>
+        </nav>
+
+        <div class="form-card">
+            <header class="form-header">
+                <div class="header-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" y1="8" x2="19" y2="14"></line><line x1="22" y1="11" x2="16" y2="11"></line></svg>
+                </div>
+                <div class="header-text">
+                    <h1>Visitor Registration</h1>
+                    <p>Please provide your details for campus entry</p>
+                </div>
+            </header>
+
+            <form id="visitorForm" class="registration-form">
+                
+                <section class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phoneNumber">Phone Number *</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your phone number" required>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="form-section">
+                    <h3>Identification</h3>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="idType">ID Proof Type *</label>
+                            <select id="idType" name="idType" required>
+                                <option value="" disabled selected>Select ID proof type</option>
+                                <option value="Aadhar">Aadhar</option>
+                                <option value="PAN">PAN</option>
+                                <option value="College ID">College ID</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="idNumber">ID Proof Number *</label>
+                            <input type="text" id="idNumber" name="idNumber" placeholder="Enter ID number" required>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="form-section">
+                    <h3>Visit Details</h3>
+                    <div class="input-group full-width">
+                        <label for="purpose">Purpose of Visit *</label>
+                        <select id="purpose" name="purpose" required>
+                            <option value="" disabled selected>Select purpose of visit</option>
+                            <option value="Campus Visit">Campus Visit</option>
+                            <option value="Placement Enquiry">Placement Enquiry</option>
+                            <option value="Admission / Hostel Enquiry">Admission / Hostel Enquiry</option>
+                            <option value="Hackathon / Event">Hackathon / Event</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="hostType">Host Type *</label>
+                            <select id="hostType" name="hostType" required>
+                                <option value="" disabled selected>Select host type</option>
+                                <option value="Faculty">Faculty</option>
+                                <option value="Student">Student</option>
+                                <option value="Office">Office</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="hostName">Host Name *</label>
+                            <input type="text" id="hostName" name="hostName" placeholder="Enter host name" required>
+                        </div>
+                    </div>
+                    <div class="input-group full-width">
+                        <label for="department">Department *</label>
+                        <input type="text" id="department" name="department" placeholder="e.g., Computer Science, Mechanical, Admin" required>
+                    </div>
+                </section>
+
+                <button type="submit" class="submit-btn">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js"></script>
+    <script src="../js/time-calculator.js"></script>
+    <script src="../js/form-handler.js"></script>
+</body>
+</html>
